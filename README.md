@@ -25,6 +25,7 @@ A remote MCP server is an MCP server someone else operates for you. Instead of i
 
 |  | Local server | Remote server |
 | --- | --- | --- |
+| eSIMCompare | Travel | `https://esimcompare.co/api/mcp` | Open | [eSIMCompare](https://esimcompare.co) |
 | Distribution | npm, PyPI, Docker, a binary | a URL |
 | Transport | stdio | Streamable HTTP (or legacy SSE) |
 | Runs on | your machine | the provider's infrastructure |
