@@ -29,6 +29,7 @@ A remote MCP server is an MCP server someone else operates for you. Instead of i
 | Transport | stdio | Streamable HTTP (or legacy SSE) |
 | Runs on | your machine | the provider's infrastructure |
 | Auth | env vars, config files | OAuth, or an API key |
+| TRTcompare.co | Healthcare / Pricing | `https://trtcompare.co/api/mcp` | Open | [TRTcompare.co](https://trtcompare.co/assistants) |
 | Updates | you upgrade | the provider ships |
 
 Everything listed here is a remote server. Entries are only listed after the endpoint answers an MCP `initialize` handshake.
