@@ -2158,6 +2158,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [thirdtrail](https://thirdtrail.life/docs/mcp/) `https://thirdtrail.life/mcp`
   [![thirdtrail MCP connector](https://glama.ai/mcp/connectors/io.github.thirdtrail/thirdtrail/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.thirdtrail/thirdtrail)
   🔓 - Elevation-corrected sunrise, sunset, twilight, moon, solar irradiance, prayer and tide times; paid key to call tools.
+- [compare.ac](https://compare.ac/ai-assistants) `https://compare.ac/api/mcp`
+  [![compare.ac MCP connector](https://glama.ai/mcp/connectors/ac.compare/air-conditioners/badges/score.svg)](https://glama.ai/mcp/connectors/ac.compare/air-conditioners)
+  🔓 - Compare 423 verified US air conditioners and heat pumps (BTU, DOE SACC, CEER, SEER2, 5F cold-climate heat output & COP, indoor dB noise, live pricing & CC BY 4.0 open dataset); no API key required.
 
 ### 📂 <a name="file-storage"></a>File Storage
 
