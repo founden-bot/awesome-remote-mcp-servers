@@ -3314,7 +3314,6 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [EDmedPrices.com](https://edmedprices.com/assistants) `https://edmedprices.com/api/mcp`
   [![EDmedPrices.com MCP connector](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices)
   🔓 - Verified US cash prices, state availability, FDA-approved vs. compounded status, and seller terms for sildenafil, tadalafil, vardenafil, and avanafil across 46 online clinics and pharmacies.
-
 - [GLP-1 Buyer Guide Prices](https://glp1buyerguide.com) `https://prices.glp1buyerguide.com/mcp`
   [![GLP-1 Buyer Guide Prices MCP connector](https://glama.ai/mcp/connectors/com.glp1buyerguide/glp1-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.glp1buyerguide/glp1-prices)
   🔓 - Month-to-month GLP-1 prices checked by GLP-1 Buyer Guide, with sources and check dates.
